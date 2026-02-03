@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenHue — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-mark" aria-hidden="true">🌿</span>
+        <span class="logo-text">GreenHue</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <a class="btn ghost" href="#" download>Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Hi, I’m Alex — a Frontend Developer</h1>
+          <p class="hero-sub">I design & build accessible, performant interfaces using modern web tech. I love green interfaces and clean UX.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn outline">Work with me</a>
+          </div>
+          <ul class="skills">
+            <li>HTML • CSS • JS</li>
+            <li>React • Vite</li>
+            <li>UI/UX • Accessibility</li>
+          </ul>
+        </div>
+
+        <div class="hero-right" id="heroCard">
+          <div class="profile-card">
+            <div class="profile-image" aria-hidden="true">
+              <!-- Placeholder circle -->
+              <svg viewBox="0 0 200 200" class="portrait-svg" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="g" x1="0" x2="1">
+                    <stop offset="0" stop-color="#d1fae5"/>
+                    <stop offset="1" stop-color="#86efac"/>
+                  </linearGradient>
+                </defs>
+                <rect width="100%" height="100%" rx="16" fill="url(#g)"/>
+                <g transform="translate(30,25)" fill="#064e3b">
+                  <circle cx="70" cy="50" r="34" opacity="0.95"/>
+                  <rect x="10" y="120" rx="10" width="120" height="30" opacity="0.9"/>
+                </g>
+              </svg>
+            </div>
+            <div class="profile-meta">
+              <h3>Alex Green</h3>
+              <p class="muted">Frontend developer & UI designer</p>
+              <div class="meta-stats">
+                <div><strong>8+</strong><span>yrs</span></div>
+                <div><strong>50+</strong><span>projects</span></div>
+                <div><strong>100%</strong><span>accessible</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card-accent"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-lead">A selection of recent work. Click any card to view details.</p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-title="EcoShop" data-desc="A progressive e-commerce storefront with fast client-side search and accessible checkout." data-tech="React, Vite, Stripe">
+            <div class="project-thumb" style="background-image:linear-gradient(135deg, rgba(12,74,48,0.18), rgba(34,197,94,0.06));"></div>
+            <h3>EcoShop</h3>
+            <p class="muted">E-commerce UI focused on sustainability and accessibility.</p>
+          </article>
+
+          <article class="project-card" data-title="GreenNotes" data-desc="A note-taking web app with local-first sync and markdown support." data-tech="Svelte, IndexedDB">
+            <div class="project-thumb" style="background-image:linear-gradient(135deg, rgba(6,95,70,0.14), rgba(52,211,153,0.05));"></div>
+            <h3>GreenNotes</h3>
+            <p class="muted">Fast, offline-first notes with delightful microinteractions.</p>
+          </article>
+
+          <article class="project-card" data-title="PlantPal" data-desc="Companion mobile web app that helps users care for houseplants with reminders." data-tech="PWA, Service Workers">
+            <div class="project-thumb" style="background-image:linear-gradient(135deg, rgba(4,120,87,0.14), rgba(99,179,128,0.05));"></div>
+            <h3>PlantPal</h3>
+            <p class="muted">PWA that keeps your plants happy with simple reminders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>I enjoy turning ideas into intuitive interfaces. I care about accessibility, performance, and thoughtful animation. Outside work I love gardening and experimenting with new green color palettes.</p>
+          <ul class="about-list">
+            <li><strong>Location:</strong> Remote</li>
+            <li><strong>Available:</strong> Yes — open to freelance & contract</li>
+            <li><strong>Interests:</strong> UI, Type, Motion</li>
+          </ul>
+        </div>
+        <div class="tools">
+          <h3>Toolbox</h3>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Svelte</span><span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-lead">Want to work together? Drop a message below.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="you@domain.com" />
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="What would you like to build?"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send message</button>
+            <small class="muted">Or email: <a href="mailto:hello@greenhue.dev">hello@greenhue.dev</a></small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> GreenHue — Built with ❤️ and green hues.</div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <h3 id="modalTitle">Project</h3>
+      <p id="modalTech" class="muted">Tech stack</p>
+      <p id="modalDesc">Project description</p>
+      <div class="modal-actions">
+        <a href="#" class="btn">View live</a>
+        <a href="#" class="btn ghost">Source</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Message sent — I’ll get back soon!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
